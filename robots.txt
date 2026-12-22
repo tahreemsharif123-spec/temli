@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tahreemsharif123-spec.github.io/temli/sitemap.xml
